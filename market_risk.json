@@ -1,14 +1,15 @@
 {
-  "date": "2026-11-26",
-  "close": 39151,
+  "date": "2026-11-30",
+  "close": 41119,
   "level": 3,
   "level_name": "危險",
-  "raw_level": 2,
-  "score": 3,
+  "raw_level": 3,
+  "score": 4,
   "lit_signals": [
     "指數破MA20",
     "指數破MA60",
-    "廣度<50%"
+    "廣度<50%",
+    "外資空單急增"
   ],
   "signals": {
     "指數破MA20": true,
@@ -16,17 +17,17 @@
     "廣度<50%": true,
     "廣度急降": false,
     "高檔背離": false,
-    "外資空單急增": false
+    "外資空單急增": true
   },
   "indicators": {
-    "b20": 0.1486,
-    "foreign_net_oi": -106275,
-    "foreign_chg5": -7056
+    "b20": 0.3784,
+    "foreign_net_oi": -109983,
+    "foreign_chg5": -6551
   },
   "data_quality": {
     "status": "OK",
-    "index_last_date": "2026-11-26",
-    "foreign_last_date": "2026-11-27",
+    "index_last_date": "2026-11-30",
+    "foreign_last_date": "2026-11-30",
     "breadth_stock_count": 74,
     "missing_fields": [],
     "note": ""
