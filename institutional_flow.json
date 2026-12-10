@@ -1,18 +1,9 @@
 {
  "version": "1.0.0",
  "unit": "億元",
- "latest_date": "2026-12-08",
+ "latest_date": "2026-12-09",
  "data_quality": "ok",
  "days": [
-  {
-   "date": "2026-09-09",
-   "foreign": 209.24,
-   "trust": 20.85,
-   "dealer": -18.84,
-   "total": 211.25,
-   "foreign_dealer": 0.0,
-   "src": "finmind"
-  },
   {
    "date": "2026-09-10",
    "foreign": -383.34,
@@ -543,43 +534,54 @@
    "total": -282.13,
    "foreign_dealer": 0.0,
    "src": "finmind"
+  },
+  {
+   "date": "2026-12-09",
+   "foreign": -357.31,
+   "trust": 21.49,
+   "dealer": -17.56,
+   "total": -353.37,
+   "foreign_dealer": 0.0,
+   "src": "twse"
   }
  ],
  "summary": {
   "foreign": {
-   "today": -249.46,
-   "sum5": -427.61,
-   "sum20": -4798.31,
-   "streak": -3,
-   "avg_sell20": 361.91,
+   "today": -357.31,
+   "sum5": -782.25,
+   "sum20": -5147.96,
+   "streak": -4,
+   "avg_sell20": 383.77,
    "signals": []
   },
   "trust": {
-   "today": -50.83,
-   "sum5": 97.43,
-   "sum20": 1693.65,
-   "streak": -2,
-   "avg_sell20": 75.72,
-   "signals": []
-  },
-  "dealer": {
-   "today": 18.16,
-   "sum5": -48.16,
-   "sum20": -1943.9,
+   "today": 21.49,
+   "sum5": 69.78,
+   "sum20": 1529.29,
    "streak": 1,
-   "avg_sell20": 182.03,
+   "avg_sell20": 75.72,
    "signals": [
     "轉買超"
    ]
   },
+  "dealer": {
+   "today": -17.56,
+   "sum5": -8.77,
+   "sum20": -2024.03,
+   "streak": -1,
+   "avg_sell20": 170.28,
+   "signals": [
+    "賣壓縮小"
+   ]
+  },
   "total": {
-   "today": -282.13,
-   "sum5": -378.33,
-   "sum20": -5048.57,
-   "streak": -3,
-   "avg_sell20": 507.58,
+   "today": -353.37,
+   "sum5": -721.22,
+   "sum20": -5642.7,
+   "streak": -4,
+   "avg_sell20": 497.3,
    "signals": []
   }
  },
- "updated_at": "2026-12-09 06:00"
+ "updated_at": "2026-12-10 09:02"
 }
