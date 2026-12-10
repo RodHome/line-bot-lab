@@ -542,7 +542,7 @@
    "dealer": -17.56,
    "total": -353.37,
    "foreign_dealer": 0.0,
-   "src": "twse"
+   "src": "finmind"
   }
  ],
  "summary": {
@@ -583,5 +583,5 @@
    "signals": []
   }
  },
- "updated_at": "2026-12-10 09:02"
+ "updated_at": "2026-12-10 13:12"
 }
