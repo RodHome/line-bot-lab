@@ -21,18 +21,16 @@
   },
   "indicators": {
     "b20": 0.1216,
-    "foreign_net_oi": -100001,
-    "foreign_chg5": 3585
+    "foreign_net_oi": -96653,
+    "foreign_chg5": 6933
   },
   "data_quality": {
-    "status": "PARTIAL_DATA",
+    "status": "OK",
     "index_last_date": "2026-12-11",
-    "foreign_last_date": "2026-12-10",
+    "foreign_last_date": "2026-12-11",
     "breadth_stock_count": 74,
-    "missing_fields": [
-      "foreign_futures"
-    ],
-    "note": "外資期貨資料未更新，今日分數排除空單跡象。"
+    "missing_fields": [],
+    "note": ""
   },
   "version": {
     "model": "1.0.1",
