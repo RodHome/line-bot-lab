@@ -1,27 +1,9 @@
 {
  "version": "1.0.0",
  "unit": "億元",
- "latest_date": "2026-12-11",
+ "latest_date": "2026-12-15",
  "data_quality": "ok",
  "days": [
-  {
-   "date": "2026-09-14",
-   "foreign": -369.64,
-   "trust": 36.96,
-   "dealer": -150.93,
-   "total": -483.61,
-   "foreign_dealer": 0.0,
-   "src": "finmind"
-  },
-  {
-   "date": "2026-09-15",
-   "foreign": -626.99,
-   "trust": -19.91,
-   "dealer": -142.06,
-   "total": -788.96,
-   "foreign_dealer": 0.0,
-   "src": "finmind"
-  },
   {
    "date": "2026-09-16",
    "foreign": -179.8,
@@ -543,41 +525,61 @@
    "total": -707.54,
    "foreign_dealer": 0.0,
    "src": "finmind"
+  },
+  {
+   "date": "2026-12-14",
+   "foreign": 249.07,
+   "trust": -20.83,
+   "dealer": 1.55,
+   "total": 229.79,
+   "foreign_dealer": 0.0,
+   "src": "finmind"
+  },
+  {
+   "date": "2026-12-15",
+   "foreign": -89.77,
+   "trust": -213.99,
+   "dealer": 5.33,
+   "total": -298.43,
+   "foreign_dealer": 0.0,
+   "src": "finmind"
   }
  ],
  "summary": {
   "foreign": {
-   "today": -501.88,
-   "sum5": -1298.7,
-   "sum20": -6014.34,
-   "streak": -6,
-   "avg_sell20": 395.19,
-   "signals": []
+   "today": -89.77,
+   "sum5": -782.87,
+   "sum20": -4772.21,
+   "streak": -1,
+   "avg_sell20": 357.83,
+   "signals": [
+    "賣壓縮小"
+   ]
   },
   "trust": {
-   "today": -97.16,
-   "sum5": -175.32,
-   "sum20": 1229.49,
-   "streak": -1,
-   "avg_sell20": 78.78,
+   "today": -213.99,
+   "sum5": -292.06,
+   "sum20": 1215.9,
+   "streak": -3,
+   "avg_sell20": 80.73,
    "signals": []
   },
   "dealer": {
-   "today": -108.5,
-   "sum5": -144.95,
-   "sum20": -2140.63,
-   "streak": -3,
-   "avg_sell20": 162.11,
+   "today": 5.33,
+   "sum5": -123.77,
+   "sum20": -1717.76,
+   "streak": 2,
+   "avg_sell20": 155.05,
    "signals": []
   },
   "total": {
-   "today": -707.54,
-   "sum5": -1618.95,
-   "sum20": -6925.48,
-   "streak": -6,
-   "avg_sell20": 484.48,
+   "today": -298.43,
+   "sum5": -1198.69,
+   "sum20": -5274.07,
+   "streak": -1,
+   "avg_sell20": 425.91,
    "signals": []
   }
  },
- "updated_at": "2026-12-12 11:36"
+ "updated_at": "2026-12-15 15:52"
 }
