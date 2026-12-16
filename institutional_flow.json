@@ -538,9 +538,9 @@
   {
    "date": "2026-12-15",
    "foreign": -89.77,
-   "trust": -213.99,
+   "trust": -198.7,
    "dealer": 5.33,
-   "total": -298.43,
+   "total": -283.14,
    "foreign_dealer": 0.0,
    "src": "finmind"
   }
@@ -557,11 +557,11 @@
    ]
   },
   "trust": {
-   "today": -213.99,
-   "sum5": -292.06,
-   "sum20": 1215.9,
+   "today": -198.7,
+   "sum5": -276.77,
+   "sum20": 1231.19,
    "streak": -3,
-   "avg_sell20": 80.73,
+   "avg_sell20": 78.54,
    "signals": []
   },
   "dealer": {
@@ -573,13 +573,13 @@
    "signals": []
   },
   "total": {
-   "today": -298.43,
-   "sum5": -1198.69,
-   "sum20": -5274.07,
+   "today": -283.14,
+   "sum5": -1183.4,
+   "sum20": -5258.78,
    "streak": -1,
-   "avg_sell20": 425.91,
+   "avg_sell20": 424.95,
    "signals": []
   }
  },
- "updated_at": "2026-12-15 15:52"
+ "updated_at": "2026-12-16 12:49"
 }
