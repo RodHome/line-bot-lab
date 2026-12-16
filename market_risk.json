@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-16",
-  "close": 36866,
+  "date": "2026-12-15",
+  "close": 36102,
   "level": 3,
   "level_name": "危險",
   "raw_level": 2,
@@ -19,19 +19,17 @@
     "外資空單急增": false
   },
   "indicators": {
-    "b20": 0.1757,
-    "foreign_net_oi": -91932,
-    "foreign_chg5": 5153
+    "b20": 0.1351,
+    "foreign_net_oi": -93429,
+    "foreign_chg5": 3656
   },
   "data_quality": {
-    "status": "PARTIAL_DATA",
-    "index_last_date": "2026-12-16",
-    "foreign_last_date": "2026-12-15",
+    "status": "OK",
+    "index_last_date": "2026-12-15",
+    "foreign_last_date": "2026-12-16",
     "breadth_stock_count": 74,
-    "missing_fields": [
-      "foreign_futures"
-    ],
-    "note": "外資期貨資料未更新，今日分數排除空單跡象。"
+    "missing_fields": [],
+    "note": ""
   },
   "version": {
     "model": "1.0.1",
