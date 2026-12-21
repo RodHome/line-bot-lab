@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-17",
-  "close": 38267,
+  "date": "2026-12-18",
+  "close": 38437,
   "level": 2,
   "level_name": "警戒",
   "raw_level": 2,
@@ -19,14 +19,14 @@
     "外資空單急增": false
   },
   "indicators": {
-    "b20": 0.3378,
-    "foreign_net_oi": -101935,
-    "foreign_chg5": -1934
+    "b20": 0.3108,
+    "foreign_net_oi": -104631,
+    "foreign_chg5": -7978
   },
   "data_quality": {
     "status": "OK",
-    "index_last_date": "2026-12-17",
-    "foreign_last_date": "2026-12-18",
+    "index_last_date": "2026-12-18",
+    "foreign_last_date": "2026-12-21",
     "breadth_stock_count": 74,
     "missing_fields": [],
     "note": ""
