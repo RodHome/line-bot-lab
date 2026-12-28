@@ -27,7 +27,7 @@
   "data_quality": {
     "status": "OK",
     "index_last_date": "2026-12-24",
-    "foreign_last_date": "2026-12-24",
+    "foreign_last_date": "2026-12-28",
     "breadth_stock_count": 74,
     "missing_fields": [],
     "note": ""
