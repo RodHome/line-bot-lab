@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-30",
-  "close": 39075,
+  "date": "2026-12-31",
+  "close": 38835,
   "level": 3,
   "level_name": "危險",
   "raw_level": 1,
@@ -19,12 +19,12 @@
   },
   "indicators": {
     "b20": 0.5676,
-    "foreign_net_oi": -104552,
-    "foreign_chg5": 614
+    "foreign_net_oi": -102910,
+    "foreign_chg5": -4307
   },
   "data_quality": {
     "status": "OK",
-    "index_last_date": "2026-12-30",
+    "index_last_date": "2026-12-31",
     "foreign_last_date": "2026-12-31",
     "breadth_stock_count": 74,
     "missing_fields": [],
